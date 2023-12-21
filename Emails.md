@@ -28,3 +28,6 @@ E em qualquer surgimento de novas dúvidas, temos a nossa base de dados de dúvi
 5. Facebook Blueprint - (https://www.facebook.com/blueprint) O blueprint é uma plataforma de cursos gratuitos online oferecidos pela meta que disponibiliza diversos cursos voltados para anúncios, resultados, usabilidade da plataforma que melhora a confiabilidade dos seus ativos na plataforma e acaba fornecendo certificações oficiais da meta!
 6. Para receber nossas novidades e atualizações, você pode se inscrever neste link - https://www.facebook.com/business/a/product-update-subscribe
 7. Especialistas de Marketing - (https://www.facebook.com/business/meta-pro-team)  O nosso time de especialistas de marketing da meta, É uma consultoria totalmente gratuita que aborda temas de como alavancar seus resultados, melhoria de captação de leads, aumento de taxa de conversão e otimização de campanhas. Como é uma consultoria muito concorrida e gratuita você consegue verificar a disponibilidade desse acompanhamento através desse site.
+
+Maria.
+Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
