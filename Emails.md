@@ -1,4 +1,4 @@
-Me chamo Maria, sou do Meta Pro Team e por hoje, estou aqui para dar te lhe passar todo o direcionamento que necessita no seu caso de número XXX! Conte conosco e estamos 100% disponíveis para lhe dar todo o nosso apoio.
+Me chamo Maria, sou do Meta Pro Team e, estou aqui para dar te lhe passar todo o direcionamento que necessita no seu caso de número XXX! Conte conosco e estamos 100% disponíveis para lhe dar todo o nosso apoio.
 
 Tentamos te ligar no número XXX e como não obtivemos êxito peço por gentileza que nos informe se há outro número de contato para agilizarmos a nossa comunicação. E o motivo deste e-mail é para pedir algumas informações e dados referente ao seu caso: 
 
