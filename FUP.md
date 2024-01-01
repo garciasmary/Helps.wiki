@@ -7,6 +7,7 @@ Saiba que estamos trabalhando para que tudo se resolva o mais rápido possível,
 Agradecemos por entrar em contato com o Meta,
 
 Maria.
+
 Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
 ____________________________________________________________________________________________
 
