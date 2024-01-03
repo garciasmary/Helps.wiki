@@ -15,7 +15,7 @@ ________________________________________________________________________________
 
 Espero que esteja super bem!
 
-Quem fala é o Victor, Meta Pro Team.
+Quem fala é a Maria, Meta Pro Team.
 
 Imagino que deva estar preocupado sobre o andamento do nosso chamado, por isso achei importante avisar que entrei em contato com o nosso time interno e fui informado que nosso chamado continua em análise.
 
