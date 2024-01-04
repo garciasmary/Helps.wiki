@@ -1,0 +1,1 @@
+IGBA (Instagram back adverdiser ) - conta automática que o sistema cria qnd vc cria anuncio pelo IG.
