@@ -7,4 +7,20 @@ REQUEST UPDATE
 LIGA PRO CLIENTE e instruí-lo a entrar no chat de novo (**NÃO ENVIAR EMAIL**) Ligar várias vezes e só fechar se não for possível falar com ele fecha o caso. 
 
 ==================
+trt não escalado - casos que temos controle 
 
+New 2 hrs trt
+RR o mais rápido possível trt
+Pending 4 hrs -ligar de meia em meia hr - no response trt
+
+TRT (normal) o tempo TOTAL que tratamos o caso 
+
+
+===================
+
+
+
+
+
+
+    
