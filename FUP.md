@@ -28,6 +28,7 @@ Um grande abraço e tenha um ótimo dia!
 Agradecemos por entrar em contato com o Meta,
 
 Maria.
+
 Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
 ___________________________________________________________________________________________
 
@@ -43,4 +44,5 @@ Gostaria de informar que o seu caso está em análise pela nossa equipe respons�
 Agradecemos por entrar em contato com o Meta,
 
 Maria.
+
 Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
