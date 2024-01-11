@@ -18,6 +18,21 @@ TRT (normal) o tempo TOTAL que tratamos o caso
 
 ===================
 
+IMPULSIONAR INSTAGRAM
+BM BAN
+CONTA RESTRITA
+
+XXXXXX, você não conseguirá fazer a vinculação da página, porque seu Gerenciador de negócios está com bloqueio permanente, desde 2021 e não há mais como recorrer. 
+Por causa disso, você está com ações limitadas mesmo. 
+Nesse caso a orientação é a seguinte: 
+
+- Criar uma Conta do Instagram e Pagina do Facebook, aproveitar que você ainda consegue publicar tanto na Página quanto no Instagram, para divulgar essas novas páginas e captar os seguidores. 
+- Criar uma Conta de anúncios nova.
+- Criar um Gerenciador de Negócios (BM) novo. 
+- Outra coisa, seu perfil pessoal no facebook, está como: Tati Albino Modeladores, e o perfil deve ter o nome de documento da pessoa física, isso pode te prejudicar quando há bloqueios e você precisa enviar documentação para provar identidade. Nesse caso, mude seu nome também, ok?
+Nesse link, está explicando sobre isso: https://www.facebook.com/help/348805468517220/
+
+Tati, eu entendo que isso pode ser frustrante e trabalhoso, mas nesse momento, essa é a única opção para que você possa continuar trabalhando na plataforma. 
 
 
 
