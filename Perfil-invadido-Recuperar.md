@@ -1,0 +1,9 @@
+
+Recuperar a conta caso acredite que sua conta do Facebook foi invadida ou se alguém a estiver usando sem a sua permissão
+https://www.facebook.com/help/203305893040179
+
+Recupere sua conta do Facebook se não conseguir entrar.
+https://www.facebook.com/help/105487009541643/
+
+Como manter sua conta do Facebook segura
+https://www.facebook.com/help/213481848684090/
