@@ -1,4 +1,4 @@
-Olá Netto,
+
 
 Espero que esteja bem, aqui é o Peterson da Meta Pro Team.
 
