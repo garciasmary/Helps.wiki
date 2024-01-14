@@ -1,6 +1,6 @@
 
 
-Espero que esteja bem, aqui é o Peterson da Meta Pro Team.
+Espero que esteja bem, aqui é Maria da Meta Pro Team.
 
 Retorno o contato apenas para informar que o time responsável segue analisando o seu caso, no entanto, não precisa se preocupar, pois continuarei te atualizando com quaisquer novidades.
 
