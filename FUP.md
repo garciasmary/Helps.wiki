@@ -9,7 +9,7 @@ Qualquer dúvida, estou a disposição.
 Tenha um ótimo dia!
 
 Atenciosamente,
-Peterson
+Maria
 Meta Pro Team | Para aprender mais sobre como apoiar o seu negócio com a Meta, visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
 
 
