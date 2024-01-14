@@ -1,3 +1,20 @@
+Olá Netto,
+
+Espero que esteja bem, aqui é o Peterson da Meta Pro Team.
+
+Retorno o contato apenas para informar que o time responsável segue analisando o seu caso, no entanto, não precisa se preocupar, pois continuarei te atualizando com quaisquer novidades.
+
+Qualquer dúvida, estou a disposição.
+
+Tenha um ótimo dia!
+
+Atenciosamente,
+Peterson
+Meta Pro Team | Para aprender mais sobre como apoiar o seu negócio com a Meta, visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
+
+
+=========================
+
 Tudo bem contigo?
 
 Estou encaminhando este e-mail para reforçar que o nosso acompanhamento é diário com o time interno, onde sempre verificamos novas atualizações pra te informar! No momento, o caso está sob análise, mas assim que obtermos uma resposta, retornaremos imediatamente, tudo bem?
