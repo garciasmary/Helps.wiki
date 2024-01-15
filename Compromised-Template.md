@@ -1,3 +1,8 @@
+## ESCALAR
+Tem BM - compromised
+
+Não tem BM  - Conta invadida
+
 # Hello Team!
 
 The client User ID: xxxxxxxxx, identified improper access to his assets on 09/xx/2023, when he received a charge on his card from Facebook for an amount much higher than what he usually invests in ads, with that, when accessing his assets identified several fraudulent campaigns originating from other countries, and also noticed that his administrative access to the Ad Account compromised by the User ID: xxxxxxxxxxx.
