@@ -1,4 +1,4 @@
-# solicitar análise - bota não funciona
+# solicitar análise - botão não funciona
 
 Pelo que pude analisar aqui, será necessário que você faça alteração do seu nome, para que esteja igual ao do seu documento, pois a sua conta vai passar por uma análise. 
 
