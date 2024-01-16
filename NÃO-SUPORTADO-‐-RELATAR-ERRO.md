@@ -1,0 +1,24 @@
+# solicitar análise - bota não funciona
+
+Pelo que pude analisar aqui, será necessário que você faça alteração do seu nome, para que esteja igual ao do seu documento, pois a sua conta vai passar por uma análise. 
+
+As causas que levam um Perfil a ficar restrito normalmente se dividem em dois aspectos, Políticas de Anúncio e Atividades Incomum. 
+
+As Políticas envolvem violações, rejeições e aspectos do Anúncio que não estão sob conformidade e quando isso ocorre de forma frequente, pode levar uma Conta de Anúncios e um Gerenciador de Negócios à restrição, sendo ela permanente ou não.
+
+Já no aspecto de Atividade Incomum, é válido ressaltar que usuários que Administrem esses Ativos devem seguir nossos Padrões de Comunidade e Políticas de Publicidade, pois o comportamento do usuário pode influenciar seus Ativos a ficarem restritos, sejam por comentários, postagens, múltiplos dispositivos conectados sem estar com a Autenticação de Dois Fatores ou cartões de crédito conectados a diversas Contas de Anúncios de Gerenciadores diferentes não sendo o proprietário do cartão a cadastrar. 
+
+Além disso, os Administradores devem criar confiabilidade com a Plataforma, tendo Perfis, Páginas e Conta do Instagram que representem Pessoas/Instituições reais para evitar quaisquer restrições as quais solicitem documento com foto ou afins, okay?
+Qualidade da conta: 
+
+## relatar erro
+
+A análise consiste de algumas etapas de times de segurança, políticas e pagamentos os quais revisam a sensibilidade daquilo que violou nossas diretrizes. Como o seu caso foi apenas em relação a segurança é natural que a plataforma aguarde você otimizar e autenticar o seu Perfil pra que a análise possa ocorrer.
+Robson
+
+Após seguir essas etapas você estará apto a fazer, de fato, a análise a qual está impedindo que o clique ocorra, mas essa ação não é imediata, pois nosso time tem uma fila de liberação de casos. Dessa forma, após fazermos esse processo, você também relatará ao nosso time interno com uma captura igual a que você me mandou mostrando que o perfil está restrito.
+Robson
+
+Buscaremos um contato o qual te dará a devolutiva via e-mail através do nosso time de engenharia e as atualizações ocorrem normalmente de 48 em 48 horas, nesse meio tempo você ainda tentará encaminhar o documento, pois o time pode liberar o botão antecipadamente também, ou seja, antes do contato via e-mail.
+Como faço para relatar um erro?
+https://www.facebook.com/business/help/1669772506455012?id=858953797905263
