@@ -4,7 +4,7 @@ Tentamos te ligar no número XXX e como não obtivemos êxito peço por gentilez
 
 -------------------------(issue do cliente, pedir dados e informações, capturas de telas e etc)--------------------------------
 
-IMPORTANTE: Vale lembrar que quando não recebemos interação sua, o caso é encerrado por protocolo no sistema, sendo enviada uma pesquisa para avaliar nossos serviços prestados, mas não se preocupe você ainda poderá seguir se comunicando por este e-mail com as informações para prosseguirmos com a investigação e direcionamento do seu caso e só deixar o seu feedback ao final com a experiência completa do nosso atendimento.
+IMPORTANTE: Vale lembrar que quando não recebemos interação sua em até 4 horas, o caso é encerrado por protocolo no sistema, sendo enviada uma pesquisa para avaliar nossos serviços prestados, mas não se preocupe você ainda poderá seguir se comunicando por este e-mail com as informações para prosseguirmos com a investigação e direcionamento do seu caso e só deixar o seu feedback ao final com a experiência completa do nosso atendimento.
 
 Reiterando que nosso objetivo é deixar o nosso contato cada vez mais dinâmico e completo para que você tenha sempre ótimas coisas a dizer sobre nós! Trabalharemos juntos para que isso se concretize XXX.
 
