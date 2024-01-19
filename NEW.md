@@ -6,7 +6,7 @@ Tentamos te ligar no número XXX e como não obtivemos êxito peço por gentilez
 
 IMPORTANTE: Vale lembrar que quando não recebemos interação sua em até 4 horas, o caso é encerrado por protocolo no sistema, sendo enviada uma pesquisa para avaliar nossos serviços prestados, mas não se preocupe você ainda poderá seguir se comunicando por este e-mail com as informações para prosseguirmos com a investigação e direcionamento do seu caso e só deixar o seu feedback ao final com a experiência completa do nosso atendimento.
 
-Reiterando que nosso objetivo é deixar o nosso contato cada vez mais dinâmico e completo para que você tenha sempre ótimas coisas a dizer sobre nós! Trabalharemos juntos para que isso se concretize XXX.
+Reiterando que nosso objetivo é deixar o nosso contato cada vez mais dinâmico e completo para que você tenha sempre ótimas coisas a dizer sobre nós! Trabalharemos juntos para que isso se concretize XXXXXXXXXX.
 
 Caso tenha alguma dúvida sobre as informações que te passei hoje, pode responder a esse e-mail, e ficaremos felizes em ajudar com tudo que pudermos!
 
@@ -14,7 +14,7 @@ Gostaria de reafirmar que nossos canais estão abertos, e que você pode nos alc
 
 E em qualquer surgimento de novas dúvidas, temos a nossa base de dados de dúvidas e soluções com milhares de tópicos e artigos que você mesmo pode conferir através do - https://www.facebook.com/business/help
 
-• XXX Como atuamos com abrangência global muitos casos podem ser facilmente resolvidos fazendo apenas alguns passos simples que você pode conferir através desses dois links que disponibilizei abaixo:
+• Como atuamos com abrangência global muitos casos podem ser facilmente resolvidos fazendo apenas alguns passos simples que você pode conferir através desses dois links que disponibilizei abaixo:
 
 1- Como faço para solucionar por conta própria um problema técnico?(https://www.facebook.com/business/help/222716205133206?id=858953797905263) Se você está enfrentando um problema técnico com sua conta
 
