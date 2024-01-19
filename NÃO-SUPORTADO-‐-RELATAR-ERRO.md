@@ -1,6 +1,8 @@
 # solicitar análise - botão não funciona
 
-Pelo que pude analisar aqui, será necessário que você faça alteração do seu nome, para que esteja igual ao do seu documento, pois a sua conta vai passar por uma análise. 
+## CONTA RESTRITA
+
+Pelo que pude analisar aqui, será necessário que você (((faça alteração do seu nome, para que esteja igual ao do seu documento))), pois a sua conta vai passar por uma análise.
 
 As causas que levam um Perfil a ficar restrito normalmente se dividem em dois aspectos, Políticas de Anúncio e Atividades Incomum. 
 
