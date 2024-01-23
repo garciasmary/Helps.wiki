@@ -21,6 +21,6 @@ Robson
 Após seguir essas etapas você estará apto a fazer, de fato, a análise a qual está impedindo que o clique ocorra, mas essa ação não é imediata, pois nosso time tem uma fila de liberação de casos. Dessa forma, após fazermos esse processo, você também relatará ao nosso time interno com uma captura igual a que você me mandou mostrando que o perfil está restrito.
 Robson
 
-Buscaremos um contato o qual te dará a devolutiva via e-mail através do nosso time de engenharia e as atualizações ocorrem normalmente de 48 em 48 horas, nesse meio tempo você ainda tentará encaminhar o documento, pois o time pode liberar o botão antecipadamente também, ou seja, antes do contato via e-mail.
+Este é o contato do nosso time de engenharia, o qual te dará a devolutiva via e-mail, e as atualizações ocorrem normalmente de 48 em 48 horas, nesse meio tempo pode ser que a questão já seja resolvida, ou seja, antes do contato via e-mail.
 Como faço para relatar um erro?
 https://www.facebook.com/business/help/1669772506455012?id=858953797905263
