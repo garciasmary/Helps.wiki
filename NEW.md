@@ -1,3 +1,41 @@
+Olá, XXXXXX! Espero que esteja bem!
+
+Aqui é Maria da Meta Pro Team e serei responsável pelo seu caso nesse contato. Aproveitando, o número do seu caso é esse aqui: xxxxxxxxxxxxxxxxxxx.
+
+Verifiquei que seu contato é referente a ...............................................Primeiramente gostaria de dizer que entendo como é importante ter informações em relação a isso portanto, darei todas as informações disponíveis para melhor entendimento e um contato frutífero em nossa tratativa de hoje. Você é extremamente importante para nós da Meta.
+
+No decorrer de nosso contato XXXXXXX é importante que consigamos nos falar por telefone para passar algumas informações de uma maneira mais humanizada e explicativa, sendo assim, gostaria de confirmar se seu melhor número de contato permanece esse: xxxxxxxxxxx
+
+XXXX, para que possamos analisar sua questão de forma detalhada preciso que me envie algumas informações essenciais:
+
+ID (número de identificação) da sua conta de anúncios;
+Você é o administrador da conta?;
+Se esta conta estiver vinculada a um gerenciador de negócios, me envie o ID deste gerenciador também;
+Nome de Usuário do Instagram (@)
+Uma explicação resumida em vídeo do que está acontecendo com sua conta, para que eu possa visualizar;
+Toda informação que você ache necessária para o caso, inclusive capturas de tela cheia;
+Um telefone para contato
+Aguardo essas informações, e gostaria de lembrar que estamos 24h por dia e à sua disposição em nossos canais de chat e e-mail.
+
+Lembrando que, caso você não responda, você poderá receber uma mensagem ou até mesmo um e-mail similar a esse nosso, exclusivamente por falta de interação dentro desse nosso primeiro contato, tudo bem? Mas, como disse, pode ficar tranquilo(a) que você não precisará tomar nenhuma ação em relação ao nosso contato. Basta responder por aqui mesmo, que assim voltaremos a nos falar!
+
+Agradecemos por entrar em contato com a Meta, desejo a você excelentes negócios e uma ótima noite!
+
+Atenciosamente,
+
+Maria
+Meta Pro Team | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
+
+
+
+
+
+===============================================================================================
+
+
+
+
+
 Me chamo Maria, sou do Meta Pro Team e, estou aqui para dar te lhe passar todo o direcionamento que necessita no seu caso de número XXX! Conte conosco e estamos 100% disponíveis para lhe dar todo o nosso apoio.
 
 Tentamos te ligar no número XXX e como não obtivemos êxito peço por gentileza que nos informe se há outro número de contato para agilizarmos a nossa comunicação. E o motivo deste e-mail é para pedir algumas informações e dados referente ao seu caso:
