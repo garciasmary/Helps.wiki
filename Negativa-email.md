@@ -1,14 +1,11 @@
 Referente a solicitação que eu havia aberto ao nosso time interno, eu já recebi uma resposta, que foi a seguinte:
 
-"Infelizmente, não será possível prosseguir a solicitação de ((disputa administrativa))), pois XXXXXXXXX ela não atende aos requisitos para Administrador do Gerenciador de Negócios, uma vez que o único administrador do Gerenciador de Negócios informado está atualmente restrito."
-
-Neste cenário, recomendamos que seja criada nova página e novo BM para que possa dar continuidade aos seus anúncios.
+Infelizmente, não será possível prosseguir a solicitação de XXXXXXXXXXX, pois XXXXXXXXX 
+Neste cenário, recomendamos que XXXXXX
 
 Aqui neste link temos mais orientações que podem lhe auxiliar nesta questão:
 
-Criar uma Página do Facebook para sua empresa: https://www.facebook.com/business/help/473994396650734?id=939256796236247
-
-Criar um Gerenciador de Negócios: https://www.facebook.com/business/help/1710077379203657?id=180505742745347
+XXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
 Qualquer dúvida estamos à disposição.
@@ -19,5 +16,5 @@ Convido você a conhecer também a nossa plataforma Blueprint, onde pode encontr
 
 Obrigada por entrar em contato com a Meta Pro Team! Tenha um ótimo dia!
 
-Thaise
+XXXXXXXX
 Meta Pro Team | Para aprender mais sobre como apoiar o seu negócio com a Meta, visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
