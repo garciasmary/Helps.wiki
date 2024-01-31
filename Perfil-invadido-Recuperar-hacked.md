@@ -7,3 +7,6 @@ https://www.facebook.com/help/105487009541643/
 
 Como manter sua conta do Facebook segura
 https://www.facebook.com/help/213481848684090/
+
+Como denunciar uma cobrança da Meta não reconhecida no seu extrato bancário
+https://www.facebook.com/help/218846068134280/
