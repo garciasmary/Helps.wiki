@@ -1,0 +1,1 @@
+Se a pessoa estiver banida, abirmos task. se não, não.
