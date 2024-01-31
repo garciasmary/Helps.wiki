@@ -10,3 +10,6 @@ https://www.facebook.com/help/213481848684090/
 
 Como denunciar uma cobrança da Meta não reconhecida no seu extrato bancário
 https://www.facebook.com/help/218846068134280/
+
+Cobranças não autorizadas ou desconhecidas
+https://www.facebook.com/help/contact/1856425021037976
