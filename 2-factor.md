@@ -4,6 +4,7 @@ fazer o passo a passo, "Salvar suas informações de login" aguardar algumas hor
 Salvar dados de login, para que a plataforma possa reconhecer o dispositivo.
 
 =========
+
 CENÁRIO: clt não tem 2 fact no perfil pessoal mas alguma BM q ela é adm tem 2 fact, conflito
 
 =========
