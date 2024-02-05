@@ -6,7 +6,7 @@ ERRO PARA CONECTAR O NÚMERO DE WHATS NA BM
 
 # SUPORTE WHATSAPP
 
-Temos um suporte específico para essas situações através do aplicativo do WhatsApp, segue passo a passo para acesso:
+Temos um suporte específico para essas situações através do aplicativo do WhatsApp, siga esse passo a passo para acesso:
 
 Método de contato preferencial da equipe:
 
