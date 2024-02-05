@@ -5,7 +5,7 @@ Não tem BM  - Conta invadida
 
 # Hello Team!
 
-The client User ID: xxxxxxxxx, identified improper access to his assets on Jan23rd, 2024, when he received a charge on his card from Facebook for an amount much higher than what he usually invests in ads, with that, when accessing his assets identified several fraudulent campaigns originating from other countries, and also noticed that his administrative access to the Ad Account compromised by the User ID: xxxxxxxxxxx.
+The client User ID: xxxxxxxxx, identified improper access to his assets on Feb23rd, 2024, when he/she was charged on his/her card from Facebook for an amount higher than what he usually invests in ads, with that, when accessing his assets identified fraudulent campaigns originating from other countries, and also noticed that lost his administrative access.
 
 == INFO ==
 
