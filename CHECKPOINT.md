@@ -1,0 +1,1 @@
+Checkpoint - clt tem que deslogar e logar novamente. as vezes logou em muitos dispositivos
