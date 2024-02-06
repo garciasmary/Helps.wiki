@@ -1,6 +1,26 @@
+XXXXXXXX, vejo que o que você está enfrentando, é um caso de situação orgânica. Nestes casos, não conseguimos oferecer suporte, pois já foge um pouco do escopo de ajuda deste canal. Mas fique tranquila(o), pois não vou te deixar na mão, irei te direcionar certinho como você faz para poder entrar em contato com a equipe que trata sobre esses casos, tudo bem?
+
+Erros orgânicos são erros de sistemas/técnicos, que não são causados por alguma configuração específica da sua Conta. 
+
+Para entrar em contato com a equipe responsável por essa questão: 
+
+- Você vai clicar na sua foto no perfil do Facebook, > Dar feedback > Ocorreu um erro.
+
+Nessa opção, você envia relatório sobre o que está acontecendo e pode anexar imagens também.
+
+A partir do momento que você relatar o erro, receberá o retorno através da caixa de entrada de suporte ou através do e-mail que utiliza para logar no facebook.
+
+Sobre a caixa de entrada de suporte:
+
+https://www.facebook.com/help/195906499396292/?helpref=related
+
+Basta aguardar e verificar a caixa diariamente.
+
+-----------------
+
 # solicitar análise - botão não funciona
 
-## CONTA RESTRITA
+ CONTA RESTRITA
 
 Pelo que pude analisar aqui, será necessário que você (((faça alteração do seu nome, para que esteja igual ao do seu documento))), pois a sua conta vai passar por uma análise.
 
