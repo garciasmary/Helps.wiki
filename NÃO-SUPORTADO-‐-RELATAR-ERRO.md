@@ -4,7 +4,7 @@ Erros orgânicos são erros de sistemas/técnicos, que não são causados por al
 
 Para entrar em contato com a equipe responsável por essa questão: 
 
-- Você vai clicar na sua foto no perfil do Facebook, > Dar feedback > Ocorreu um erro.
+- Você vai clicar na sua foto no perfil do Facebook > Dar feedback > Ocorreu um erro.
 
 Nessa opção, você envia relatório sobre o que está acontecendo e pode anexar imagens também.
 
