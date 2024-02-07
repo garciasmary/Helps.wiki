@@ -26,3 +26,5 @@ Eles também podem te auxiliar através do e-mail para o Suporte: smb@support.wh
 Aqui estão todos os meios de contatar o Suporte do WhatsApp, incluindo o WhatsApp Business: https://www.whatsapp.com/contact/?lang=pt_br
 
 E esse aqui é um formulário direto para solicitar ajuda com ao Suporte do WhatsApp, você preenche as informações e eles entrarão em contato: https://www.whatsapp.com/contact/?lang=pt_br&subject=messenge
+
+### LINK PARA STATUS DE ERRO META (CONSULTAR) https://metastatus.com/
