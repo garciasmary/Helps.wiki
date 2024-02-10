@@ -11,7 +11,7 @@ https://www.intern.facebook.com/help/contact/383743422032314
 **PORTUGAL**
 Mercados compatíveis com plataformas de vendas no Facebook - https://www.facebook.com/business/help/549256849084694
 
-abrindo esse help vai ver que Poertugal não ta na lista
+abrindo esse help vai ver que Portugal não ta na lista
 
 não temos muitas informações do pq
 
