@@ -28,3 +28,9 @@ Aqui estão todos os meios de contatar o Suporte do WhatsApp, incluindo o WhatsA
 E esse aqui é um formulário direto para solicitar ajuda com ao Suporte do WhatsApp, você preenche as informações e eles entrarão em contato: https://www.whatsapp.com/contact/?lang=pt_br&subject=messenge
 
 ### LINK PARA STATUS DE ERRO META (CONSULTAR) https://metastatus.com/
+
+=======================
+**Selo de Verificação** - [Entre na lista de espera agora](https://www.facebook.com/business/tools/meta-verified-for-business).
+
+Sobre as contas de empresas confirmadas
+https://faq.whatsapp.com/794517045178057/?locale=pt_BR
