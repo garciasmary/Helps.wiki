@@ -1,6 +1,6 @@
 Olá, XXXXXX! Espero que esteja bem!
 
-Aqui é Maria da Meta Pro Team e serei responsável pelo seu caso nesse contato. Aproveitando, o número do seu caso é esse aqui: xxxxxxxxxxxxxxxxxxx.
+Aqui é Maria da Meta Support Pro e serei responsável pelo seu caso nesse contato. Aproveitando, o número do seu caso é esse aqui: xxxxxxxxxxxxxxxxxxx.
 
 Verifiquei que seu contato é referente a ...............................................Primeiramente gostaria de dizer que entendo como é importante ter informações em relação a isso portanto, darei todas as informações disponíveis para melhor entendimento e um contato frutífero em nossa tratativa de hoje. Você é extremamente importante para nós da Meta.
 
@@ -19,13 +19,12 @@ Aguardo essas informações, e gostaria de lembrar que estamos 24h por dia e à 
 
 Lembrando que, caso você não responda, você poderá receber uma mensagem ou até mesmo um e-mail similar a esse nosso, exclusivamente por falta de interação dentro desse nosso primeiro contato, tudo bem? Mas, como disse, pode ficar tranquilo(a) que você não precisará tomar nenhuma ação em relação ao nosso contato. Basta responder por aqui mesmo, que assim voltaremos a nos falar!
 
-Agradecemos por entrar em contato com a Meta, desejo a você excelentes negócios e uma ótima noite!
+Agradecemos por entrar em contato com a Meta, desejo a você excelentes negócios e um ótimo dia!
 
 Atenciosamente,
 
 Maria
-Meta Pro Team | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
-
+Meta Support Pro
 
 
 
