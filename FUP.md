@@ -11,9 +11,7 @@ Tenha um ótimo dia!
 Atenciosamente,
 
 Maria
-Meta Pro Team | Para aprender mais sobre como apoiar o seu negócio com a Meta, visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
-
-
+Meta Support Pro 
 =========================
 
 Tudo bem contigo?
@@ -24,9 +22,8 @@ Saiba que estamos trabalhando para que tudo se resolva o mais rápido possível,
 
 Agradecemos por entrar em contato com o Meta,
 
-Maria.
-
-Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
+Maria
+Meta Support Pro 
 ____________________________________________________________________________________________
 
 
@@ -45,9 +42,8 @@ Um grande abraço e tenha um ótimo dia!
 
 Agradecemos por entrar em contato com o Meta,
 
-Maria.
-
-Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
+Maria
+Meta Support Pro 
 ___________________________________________________________________________________________
 
 
@@ -61,6 +57,5 @@ Gostaria de informar que o seu caso está em análise pela nossa equipe respons�
 
 Agradecemos por entrar em contato com o Meta,
 
-Maria.
-
-Meta Pro Team | Um serviço contratado pela Meta | Para aprender mais sobre como apoiar seu negócio com a Meta visite: https://www.facebook.com/business/help e https://www.facebook.com/business/learn/courses
+Maria
+Meta Support Pro 
