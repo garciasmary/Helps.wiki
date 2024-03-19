@@ -167,6 +167,21 @@ Meta Pro Team
 
 ##### ABANDONO DE E-MAIL
 
+ALERTA - NO RESPONSE
+
+Espero que esteja bem! 
+
+Este email é para relembrá-lo que estamos no aguardo da sua resposta, precisamos das informações solicitadas anteriormente para darmos continuidade ao nosso atendimento. 
+Caso não houver uma interação sua, em até 4 horas, por protocolo, essa interação será encerrada, e caso ainda precise, você poderá abrir uma nova solicitação pelo nosso canal de suporte no email ou via chat. 
+
+Desejo um excelente dia! A Meta agradece o seu contato,
+
+Maria
+Meta Pro Team
+
+-------
+NO RESPONSE FINAL
+
 Boa tarde, espero que esteja bem!
 
 XXXX, atuamos com uma fila de atendimento de solicitações, dependemos do seu retorno para darmos continuidade. Como não obtivemos interações sua, o nosso caso será encerrado automaticamente pelo bot. Mas não se preocupe, se precisar ajuda, poderá retornar o contato conosco, nosso suporte está disponível 24 horas por dia, 7 dias por semana e é sempre um prazer falar contigo.
@@ -175,6 +190,10 @@ Desejo um excelente dia! A Meta agradece o seu contato,
 
 Maria
 Meta Pro Team
+
+
+
+ 
 
 
 ###### SOLICITAR GRAVAÇÃO
