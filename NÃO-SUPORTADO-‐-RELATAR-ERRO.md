@@ -1,3 +1,15 @@
+Claro, Graziella, verifiquei aqui seu caso, que você entrou em contato nesse suporte e foi até aberto uma solicitação interna para o seu caso, e o time respondeu que você deve contatar a equipe de engenharia responsável por relatos de erro, e o caminho para reportar esse erro é através do perfil do próprio usuário. Vi aqui também que você já relatou esse erro e está no aguardo da resposta, correto?
+
+xxxxxxxx, muito bem, você fez o caminho certo, preciso te esclarecer, que aqui nesse suporte, nós não temos escopo para reportes de erro, a Meta é uma empresa muito grande e tem seu suporte setorizado, para melhor atender a cada situação. Infelizmente não temos acesso aos relatórios de casos que são enviados para outras equipes, e também não nos é passado nenhum prazo, até porque cada situação tem uma complexidade diferente. Mas posse te garantir que, se você fez o reporte do erro, sua conta está em analise, e vão te responder ou pode ser que você apenas note uma correção do erro, se for o caso.
+
+Nesse momento, a opção é aguardar mesmo, seu relato já foi enviado e está em processo de análise, ta bem?
+
+Esse suporte é diferente desse aqui, Grazi, eles só atendem via relatório mesmo.
+
+Mas pode ficar tranquila, viu... Como te falei acima, está em processo
+
+=======================================
+
 XXXXXXXX, vejo que o que você está enfrentando, é um caso de situação orgânica. Nestes casos, não conseguimos oferecer suporte, pois já foge um pouco do escopo de ajuda deste canal. Mas fique tranquila(o), pois não vou te deixar na mão, irei te direcionar certinho como você faz para poder entrar em contato com a equipe que trata sobre esses casos, tudo bem?
 
 Erros orgânicos são erros de sistemas/técnicos, que não são causados por alguma configuração específica da sua Conta. 
