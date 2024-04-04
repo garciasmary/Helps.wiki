@@ -26,7 +26,7 @@ Para relatar algo que não está funcionando usando as configurações:
 6 - Siga as instruções na tela.
 Ao relatar problemas no momento que acontecem, você está ajudando a melhorar o Instagram. Sinalizando a situação ao time de engenheiros que realiza as atualizações da plataforma para que eles possam atuar em qualquer instabilidade que esteja acontecendo.
 
-Ressaltando que não significa que os mesmos entrarão em contato contigo, porém colherão as informações adicionadas para efetuarem as atualizações sistêmicas.
+Ressaltando que não significa que os mesmos entrarão em contato contigo, porém colherão as informações adicionadas para efetuarem as atualizações sistêmicas. E lembramos também que não temos acesso ao andamento desses relatos aqui por meio desse suporte, pois de trata de um outro setor do suporte. 
 
 Entendo o quanto esta questão é importante para você e seus negócios, porém, nossos especialistas informaram que o processo deve ser feito pelo próprio usuário através do próprio aplicativo do Instagram.
 
