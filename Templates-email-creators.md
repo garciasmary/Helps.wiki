@@ -1,6 +1,6 @@
 # Relatar Erro
 
-Eu sou a Maria da Meta Pro Team, 
+Eu sou a Maria da Meta Support Pro, 
 
 XXXXX, obtivemos uma resposta do time interno sobre a questão que vem ocorrendo em sua conta, e nos informaram que será necessário efetuar o processo abaixo:
 
@@ -34,7 +34,7 @@ Caso você precise de mais alguma coisa, fique à vontade para entrar em contato
 Nós da Meta Pro Team agradecemos o seu contato! Tenha um ótimo dia!
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 
 ## EMAIL DE SPAM
@@ -62,7 +62,7 @@ Caso você precise de mais alguma coisa, fique à vontade para entrar em contato
 Nós da Meta Pro Team agradecemos o seu contato! Tenha um ótimo dia!
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 
 ### EMAIL DE PHISHING
@@ -100,7 +100,7 @@ Obrigado por entrar em contato com a Meta Pro Team.
 Espero que tenha um excelente dia!
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 
 #### EMAIL DE CONTEÚDO REMOVIDO
@@ -162,7 +162,7 @@ Caso você precise de mais alguma coisa, fique à vontade para entrar em contato
 Nós da Meta Pro Team agradecemos o seu contato! Tenha um ótimo dia!
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 
 ##### ABANDONO DE E-MAIL
@@ -177,7 +177,7 @@ Caso não houver uma interação sua, em até 4 horas, por protocolo, essa inter
 Desejo um excelente dia! A Meta agradece o seu contato,
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 -------
 NO RESPONSE FINAL
@@ -189,7 +189,7 @@ XXXX, atuamos com uma fila de atendimento de solicitações, dependemos do seu r
 Desejo um excelente dia! A Meta agradece o seu contato,
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 
 
@@ -218,7 +218,7 @@ Lembrando que, caso você não responda este e-mail, o caso será encerrado por 
 Agradecemos por entrar em contato com o Meta,
 
 Maria.
-Meta Pro Team
+Meta Support Pro
 
 ####### ENCERRAMENTO DE CASO IMPERSONATION
 
@@ -236,7 +236,7 @@ Obrigado por entrar em contato com a Meta Pro Team.
 Espero que tenha um excelente dia!
 
 Maria
-Meta Pro Team
+Meta Support Pro
 
 ######## NEW E-MAIL
 
@@ -262,4 +262,4 @@ Só lembrando que sem interação o caso será encerrado. Mas você pode retorna
 
 Desejo um excelente dia! A Meta agradece o seu contato,
 Maria
-Meta Pro Team
+Meta Support Pro
