@@ -1,1 +1,0 @@
-Suporte para pagamentos do Facebook para criadores de conteúdo 
