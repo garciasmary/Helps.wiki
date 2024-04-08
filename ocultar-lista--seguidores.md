@@ -1,0 +1,2 @@
+Quando a conta é criador de conteúdo e atinge mais de 5mil seguidores, os seguidores dela ficam ocultados automaticamente, só aparecer os 20/30 últimos seguidores orgânicos por comprovação da plataforma mesmo, mas logo abaixo sempre vai aparecer "e mais xxxx pessoas seguem"
+Isso mesmo! É algo orgânico/ automático da plataforma mesmo, não tem uma ferramenta pra tornar assim, ta bem?
