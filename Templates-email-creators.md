@@ -34,7 +34,7 @@ Caso você precise de mais alguma coisa, fique à vontade para entrar em contato
 Nós da Meta Pro Team agradecemos o seu contato! Tenha um ótimo dia!
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 
 ## EMAIL DE SPAM
@@ -62,7 +62,7 @@ Caso você precise de mais alguma coisa, fique à vontade para entrar em contato
 Nós da Meta Pro Team agradecemos o seu contato! Tenha um ótimo dia!
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 
 ### EMAIL DE PHISHING
@@ -100,7 +100,7 @@ Obrigado por entrar em contato com a Meta Pro Team.
 Espero que tenha um excelente dia!
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 
 #### EMAIL DE CONTEÚDO REMOVIDO
@@ -162,7 +162,7 @@ Caso você precise de mais alguma coisa, fique à vontade para entrar em contato
 Nós da Meta Pro Team agradecemos o seu contato! Tenha um ótimo dia!
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 
 ##### ABANDONO DE E-MAIL
@@ -177,7 +177,7 @@ Caso não houver uma interação sua, em até 4 horas, por protocolo, essa inter
 Desejo um excelente dia! A Meta agradece o seu contato,
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 -------
 NO RESPONSE FINAL
@@ -189,7 +189,7 @@ XXXX, atuamos com uma fila de atendimento de solicitações, dependemos do seu r
 Desejo um excelente dia! A Meta agradece o seu contato,
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 
 
@@ -218,7 +218,7 @@ Lembrando que, caso você não responda este e-mail, o caso será encerrado por 
 Agradecemos por entrar em contato com o Meta,
 
 Maria.
-Meta Support Pro
+Meta Pro Team
 
 ####### ENCERRAMENTO DE CASO IMPERSONATION
 
@@ -236,7 +236,7 @@ Obrigado por entrar em contato com a Meta Pro Team.
 Espero que tenha um excelente dia!
 
 Maria
-Meta Support Pro
+Meta Pro Team
 
 ######## NEW E-MAIL
 
