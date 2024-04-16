@@ -1,6 +1,6 @@
 # Relatar Erro
 
-Eu sou a Maria da Meta Support Pro, 
+Eu sou a Maria da Meta Pro Team, 
 
 XXXXX, obtivemos uma resposta do time interno sobre a questão que vem ocorrendo em sua conta, e nos informaram que será necessário efetuar o processo abaixo:
 
@@ -242,7 +242,7 @@ Meta Support Pro
 
 Bom dia, espero que esteja bem!
 
-Me chamo Maria, sou da Meta Pro Team. O ID do seu caso é xxxxxxx. Agora sou responsável pelo seu caso e irei te orientar até o final. Entendi que você está com uma questão sobre xxxxx. Fica tranquilo que eu estarei do seu lado para que possamos esclarecer e solucionar essa questão da melhor forma possível!
+Me chamo Maria, sou da Meta Pro Team. O ID do seu caso é xxxxxxx. Agora sou responsável pelo seu caso e irei te orientar até o final. Entendi que você está com uma questão sobre xxxxx. Ficque tranquilo que eu estarei do seu lado para que possamos esclarecer e solucionar essa questão da melhor forma possível!
 
 Para que eu possa analisar melhor para você, peço que siga esse caminho para que possamos verificar a qualidade da conta:
 1. Acesse o aplicativo do Instagram
@@ -261,5 +261,7 @@ Fico no aguardo de seu retorno, combinado?
 Só lembrando que sem interação o caso será encerrado. Mas você pode retornar conosco sempre que desejar, nosso suporte está disponível 24 horas por dia, 7 dias por semana e é sempre um prazer falar contigo.
 
 Desejo um excelente dia! A Meta agradece o seu contato,
+
 Maria
-Meta Support Pro
+
+Meta Pro Team
