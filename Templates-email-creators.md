@@ -265,3 +265,20 @@ Desejo um excelente dia! A Meta agradece o seu contato,
 Maria
 
 Meta Pro Team
+
+#########FINALIZAÇÃO
+
+Olá XXXXXXX, bom dia!
+
+Espero que esteja bem!
+
+Saiba que foi prazer atender o seu caso hoje, espero que durante nosso alinhamento e esclarecimento em relação ao seu chamado conosco, as informações passadas tenham sido úteis para melhor compreensão.
+
+Fico feliz que deu tudo certo sobre essa questão e as dúvidas foram sanadas.
+
+Agradecemos sua compreensão. Estamos encerrando novamente esse caso, sinta-se a vontade para retornar conosco sempre que precisar. Agradecemos o contato com a Meta Pro Team. Tenha um bom dia
+
+Agradecemos por entrar em contato com o Meta,
+
+Maria
+Meta Pro Team
