@@ -18,3 +18,27 @@ Se tiverem dúvidas, me chamem ou algum SME.
 
 https://www.facebook.com/business/tools/meta-business-suite/
 
+
+============================
+ENTREGA/ENGAJAMENTO BAIXA
+
+Obrigado pelo envio da captura de tela do status da sua Conta. 
+
+Com ela, verificamos que não há impedimentos para a entrega do seu conteúdo na plataforma.
+
+Caso você acredite mesmo assim que haja algum tipo de diminuição no alcance dos seus posts, você pode fazer uma verificação em sua conta e tomar algumas atitudes, como, por exemplo:
+
+1. Moderar o número de postagens, evitando posts seguidos com pouco intervalo de tempo,
+2. Moderar uso de hashtags,
+3. Revisar e apagar postagens que podem violar nossas políticas,
+4. Desvincular aplicativos é sempre importante,
+5. Evitar conectar sua conta a serviços que possam ser identificados como parte de sistemas para compra de seguidores.
+
+Também vou deixar esse link com sugestões e artigos para melhora de engajamento aqui na plataforma: https://www.facebook.com/business/goals/increase-social-media-engagement?wtsid=rdr_0lzdZP505YbaBNopW
+
+Recomendações no Instagram: o que os criadores de conteúdo precisam saber | Instagram for Creators [url=https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators]
+
+Sobre os Insights do Instagram | Central de Ajuda do Instagram [url=[https://help.instagram.com/788388387972460/](https://l.facebook.com/l.php?u=https%3A%2F%2Fhelp.instagram.com%2F788388387972460%2F&h=AT1lVLFc9FqFPDyRreZz1nLTZXXBcgH_ql6iFZZgvrmmivHTttTuvspji-uAINDTc6oEM5SWGQ4ZRAlHOPHC7I2Bua3KS32y26OWZ7wrfRHZ1Q9J0ZSdmz5MCcHbQWFuZTFJdXKrDj2cmQpwNQ)]
+
+Entenda como os algoritmos do Instagram funcionam e como eles afetam a classificação | Instagram for Creators [url=https://creators.instagram.com/grow/algorithms-and-ranking]
+
