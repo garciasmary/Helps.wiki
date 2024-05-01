@@ -1,10 +1,16 @@
 
+XXXXXXX, obrigada por aguardar, para podemos seguir com a tratativa do atendimento aqui, vou alinha com você que "shadowban" não é um termo oficial da Meta, não existe essa programação da plataforma, mas é fomentado por gerenciadores de trafego para atrair clientes, ok?
 
-Sempre que um cliente entrar alegando que o engajamento dele está baixo, não está entregando como antes, “foi só assinar o Meta Verified e meu alcance diminuiu”, vocês tem várias opções para esclarecer com o cliente, e vou deixar aqui as melhores e que sempre dão certo. 
+XXXXXXXX, enquanto pedi que aguardasse, verifiquei sua conta, e pude constatar que ela está saudável e sem nenhuma restrição, isso é um sinal muito bom! Nesse caso, é apenas uma questão de estudar suas métricas, seu público e conteúdo. E para te ajudar nisso, vou te passar algumas dicas muito valiosas de como você deve fazer!
 
-Análise dos Insights pelo Meta Business Suite, o cliente precisa entender que a precisão do seu alcance e engajamento pelo Meta Business Suite é muito mais preciso do que utilizando o do próprio Instagram, uma vez onde ele recolhe resultados a todo momento, então sempre perguntar se o cliente analisa pelo MBS ou direto no Instagram, caso seja pelo Instagram, informar que no final do atendimento vai encaminhar o link para vincular a conta do Instagram no MBS. 
+Primeiramente, é imprescindível que a análise dos Insights seja feita pelo Meta Business Suite, o cálculo do alcance e engajamento pelo Meta Business Suite é muito mais preciso do que o do próprio app do Instagram, pois colhe os resultados a todo momento. 
 
-Pedir para o cliente estudar seu público, analisar quais temas de conteúdo viralizam, horários de publicação em qualquer formato (reels, stories, feed), para que ele conheça mais o seu público e também entenda como o engajamento orgânico está acontecendo na conta dele, 🚨 mas atenção 🚨se o cliente pedir para VOCÊ analisar os conteúdos dele e estar encaminhando temas, o que viralizou ou não, alinhe com ele que nós do suporte Meta não somos autorizados a estar analisando conteúdo de marketing, mas pode estar encaminhando os horários onde tem maior concentração de pessoas on-line na plataforma, para que ele esteja efetuando teste de horários no post de seus conteúdos em diversos formatos 😊 
+Aqui está o link para vincular a conta do Instagram no Meta Business Suite, caso precise:
+https://www.facebook.com/business/m/get-started-meta-advertising?content_id=KYJeywGxj32Bmq6&ref=sem_smb&utm_term=meta%20business%20suite&gclid=cc3157a38dad1122774d3191d8434cf1&msclkid=cc3157a38dad1122774d3191d8434cf1
+
+Estudar seu público é essencial, analisar quais temas de conteúdo mais viralizam, duração dos vídeos, horários de publicação em todos os formatos (reels, stories, feed, etc), para que você conheça mais o seu público e também entenda como o engajamento orgânico está acontecendo na sua conta.
+
+Vou deixar aqui pra você os horários onde tem maior concentração de pessoas on-line na plataforma, para que  você faça teste de horários no post de seus conteúdos em diversos formatos, é apenas uma estimativa geral, o ideal é você estudar os horários específicos do seu público. 😊 
 
 Segunda-feira á Sexta-feira:
 08:00am - 11:30am.   18:00pm - 22:00pm. 
@@ -12,11 +18,14 @@ Segunda-feira á Sexta-feira:
 Sábado e Domingo. 
 10:00am - 13:00pm.    19:30pm - 23:30pm. 
 
-Em demais situações de engajamento, podemos sempre usar as duas formas de tratar com o cliente acima para melhor análise de seu conteúdo e alcance, o restante vocês podem seguir o feeling~ durante atendimento, mas sem mentir para o cliente!!!!!!!! 
+É importante  lembrar que criadores de conteúdo devem constantemente fazer essas análises, pois justamente para manter a atenção do público em grande escala, a plataforma/algoritmo está sempre se atualizando segundo o interesse do público no geral.
 
-Se tiverem dúvidas, me chamem ou algum SME.
+XXXXXXXX, Tenho certeza que colocando essas orientações em prática, seu engajamento só tende a melhorar! 
 
-https://www.facebook.com/business/tools/meta-business-suite/
+
+Veja como os algoritmos do Instagram podem ajudar você: https://creators.instagram.com/grow/algorithms-and-ranking
+
+
 
 
 ============================
