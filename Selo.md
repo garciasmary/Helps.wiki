@@ -28,3 +28,11 @@ Sempre que você precisar pode nos contatar que ficaremos felizes em ajudar, poi
 
 Nós da Meta Pro Team esperamos que você tenha uma ótima semana e muito sucesso! 😊
 
+=======
+
+SELO RECENTE QUE NÃO APARECE PARA OUTRAS CONTAS
+
+XXXXXXXX, fizemos todas as verificações e testes aqui na sua conta e, o que acontece, é que seu selo foi aprovado apenas há XXXXX dias (Meta Verified - Data de aprovação - MÊS XXXXX, 2024), então nesse momento, ela está num período de assimilação pela plataforma ainda, essa instabilidade é momentânea e comum de acontecer, sua conta foi testada aqui pelo computador e software, e está aparecendo para outras contas normalmente, com o selo, você pode verificar pedindo para alguém confirmar pra você :)
+
+O esperado, é que apareça para todas contas nos próximos dias, mas caso isso não aconteça, você pode voltar aqui no nosso suporte, ta? Que vamos verificar certinho a situação. 
+Se for o caso, você nos envia um print sobre isso, de outra conta, e outro dispositivo, ta bem? 
