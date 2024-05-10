@@ -1,5 +1,5 @@
 
-XXXXXXX, obrigada por aguardar, para podemos seguir com a tratativa do atendimento aqui, vou alinha com você que "shadowban" não é um termo oficial da Meta, não existe essa programação da plataforma, mas é fomentado por gerenciadores de trafego para atrair clientes, ok?
+XXXXXXX, obrigada por aguardar, para podemos seguir com a tratativa do atendimento aqui, vou alinhar com você que "shadowban" não é um termo oficial da Meta, não existe essa programação da plataforma, mas é fomentado por gerenciadores de trafego para atrair clientes, ok?
 
 XXXXXXXX, enquanto pedi que aguardasse, verifiquei sua conta, e pude constatar que ela está saudável e sem nenhuma restrição, isso é um sinal muito bom! Nesse caso, é apenas uma questão de estudar suas métricas, seu público e conteúdo. E para te ajudar nisso, vou te passar algumas dicas muito valiosas de como você deve fazer!
 
