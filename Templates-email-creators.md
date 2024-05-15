@@ -240,17 +240,18 @@ Meta Pro Team
 
 ######## NEW E-MAIL
 
-Bom dia, espero que esteja bem!
+Bom dia/XXXX, espero que esteja bem!
 
-Me chamo Maria, sou da Meta Pro Team. O ID do seu caso é xxxxxxx. Agora sou responsável pelo seu caso e irei te orientar até o final. Entendi que você está com uma questão sobre xxxxx. Ficque tranquilo que eu estarei do seu lado para que possamos esclarecer e solucionar essa questão da melhor forma possível!
+Me chamo Maria, sou da Meta Pro Team. O ID do seu caso é xxxxxxx. Agora sou responsável pelo seu caso e irei te orientar até o final. Entendi que você está com uma questão sobre xxxxx. Fique tranquilo que eu estarei do seu lado para que possamos esclarecer essa questão da melhor forma possível!
 
-Para que eu possa analisar melhor para você, peço que siga esse caminho para que possamos verificar a qualidade da conta:
+Para analisarmos melhor, peço que siga esse caminho para que possamos verificar a qualidade da conta:
+
 1. Acesse o aplicativo do Instagram
 2. Clique nas três linhas, situadas no canto superior direito
 3. Clique em "Configurações e Privacidade"
 4. Desça até o final da página e selecione "status da conta" e envie uma captura de tela cheia.
 
-Além disso, para ajudar a estabelecer um diagnóstico, poderia confirmar se:
+Além disso, para ajudar a estabelecer um diagnóstico, me confirme se:
 
 -Já acessou por outro dispositivo móvel ou computador e o erro persiste
 -Já atualizou o aplicativo do Instagram.
