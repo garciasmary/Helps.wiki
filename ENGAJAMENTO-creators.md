@@ -1,6 +1,8 @@
 
 XXXXXXX, obrigada por aguardar, para podemos seguir com a tratativa do atendimento aqui, vou alinhar com você que "shadowban" não é um termo oficial da Meta, não existe essa programação da plataforma, mas é fomentado por gerenciadores de trafego para atrair clientes, ok?
 
+------------
+
 XXXXXXXX, enquanto pedi que aguardasse, verifiquei sua conta, e pude constatar que ela está saudável e sem nenhuma restrição, isso é um sinal muito bom! Nesse caso, é apenas uma questão de estudar suas métricas, seu público e conteúdo. E para te ajudar nisso, vou te passar algumas dicas muito valiosas de como você deve fazer!
 
 Primeiramente, é imprescindível que a análise dos Insights seja feita pelo Meta Business Suite, o cálculo do alcance e engajamento pelo Meta Business Suite é muito mais preciso do que o do próprio app do Instagram, pois colhe os resultados a todo momento. 
@@ -23,10 +25,18 @@ Sábado e Domingo.
 XXXXXXXX, Tenho certeza que colocando essas orientações em prática, seu engajamento só tende a melhorar! 
 
 
+
+
+
+Vou deixar alguns links com sugestões e artigos pra melhora de engajamento aqui na plataforma que você pode ler mais tarde se desejar! E vão ficar salvos no nosso chat também, sempre que precisar!
+
+Este primeiro te explica como trabalhar com o algoritmo para aumentar o seu engajamento: https://www.facebook.com/business/goals/increase-social-media-engagement?wtsid=rdr_0lzdZP505YbaBNopW
+
+Este segundo te da dicas de como aumentar sua visibilidade na plataforma: https://www.facebook.com/business/help/2354934928109168?id=939256796236247
+
 Veja como os algoritmos do Instagram podem ajudar você: https://creators.instagram.com/grow/algorithms-and-ranking
 
-
-
+E este último, você encontrará nossa plataforma de cursos totalmente voltada a criadores de conteúdo, lá você terá acesso a atividades sobre todos os temas que farão você crescer ainda mais, e o melhor, totalmente gratuita! Segue o link: https://www.facebook.com/creators
 
 ============================
 ENTREGA/ENGAJAMENTO BAIXA
