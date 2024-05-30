@@ -3,7 +3,8 @@ XXXXXXX, obrigada por aguardar, para podemos seguir com a tratativa do atendimen
 
 ------------
 
-XXXXXXXX, enquanto pedi que aguardasse, verifiquei sua conta, e pude constatar que ela está saudável e sem nenhuma restrição, isso é um sinal muito bom! Nesse caso, é apenas uma questão de estudar suas métricas, seu público e conteúdo. E para te ajudar nisso, vou te passar algumas dicas muito valiosas de como você deve fazer!
+XXXXXXXX, enquanto pedi que aguardasse, verifiquei sua conta, e pude constatar que ela está saudável e sem nenhuma restrição, isso é um sinal muito bom! Nesse caso, é apenas uma questão de estudar suas métricas, seu público e conteúdo. XXXXXXX, apenas para alinhar com você, este suporte aqui é voltado para as tratativas do Selo Meta Verified, e engajamento é algo de total responsabilidade do criador de conteúdo. Mas fique tranquilo que vou te passar algumas dicas oficiais da Meta pra te ajudar nessa questão
+
 
 Primeiramente, é imprescindível que a análise dos Insights seja feita pelo Meta Business Suite, o cálculo do alcance e engajamento pelo Meta Business Suite é muito mais preciso do que o do próprio app do Instagram, pois colhe os resultados a todo momento. 
 
@@ -20,13 +21,6 @@ Segunda-feira á Sexta-feira:
 Sábado e Domingo. 
 10:00am - 13:00pm.    19:30pm - 23:30pm. 
 
-É importante  lembrar que criadores de conteúdo devem constantemente fazer essas análises, pois justamente para manter a atenção do público em grande escala, a plataforma/algoritmo está sempre se atualizando segundo o interesse do público no geral.
-
-XXXXXXXX, Tenho certeza que colocando essas orientações em prática, seu engajamento só tende a melhorar! 
-
-
-
-
 
 Vou deixar alguns links com sugestões e artigos pra melhora de engajamento aqui na plataforma que você pode ler mais tarde se desejar! E vão ficar salvos no nosso chat também, sempre que precisar!
 
@@ -37,6 +31,20 @@ Este segundo te da dicas de como aumentar sua visibilidade na plataforma: https:
 Veja como os algoritmos do Instagram podem ajudar você: https://creators.instagram.com/grow/algorithms-and-ranking
 
 E este último, você encontrará nossa plataforma de cursos totalmente voltada a criadores de conteúdo, lá você terá acesso a atividades sobre todos os temas que farão você crescer ainda mais, e o melhor, totalmente gratuita! Segue o link: https://www.facebook.com/creators
+
+
+É importante  lembrar que criadores de conteúdo devem constantemente fazer essas análises, pois justamente para manter a atenção do público em grande escala, a plataforma/algoritmo está sempre se atualizando segundo o interesse do público no geral.
+
+XXXXXXXX, Tenho certeza que colocando essas orientações em prática, seu engajamento só tende a melhorar! 
+
+
+
+
+
+
+
+
+
 
 ============================
 ENTREGA/ENGAJAMENTO BAIXA
