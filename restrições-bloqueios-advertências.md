@@ -6,6 +6,30 @@ O que fazer caso acredite que o Instagram não deveria ter removido sua publica�
 
 Diretrizes da Comunidade: https://help.instagram.com/477434105621119?helpref=faq_content
 
+==============
+
+Perfeito, XXXXX , obrigada pelo envio! (Status da conta)
+
+XXXXX, como podemos verificar nas imagens que você nos enviou, sua conta está com uma restrição temporária, por causa de conteúdos que foram sinalizados e removidos. Toda vez que algum conteúdo infringe as politicas das Diretrizes da comunidade do Instagram, as contas são sinalizadas (recebe aviso/advertência) , e isso acarreta consequências para a conta desde o momento que recebe o primeiro aviso/advertência. 
+
+Depois disso, o conteúdo pode ser removido, tudo é contabilizado pelo próprio algoritmo, avisos/advertências, conteúdos removidos, e conforme você vai tendo mais advertências, pode aumentar o prazo das restrições também.
+
+O que pode impedir o usuário de usar algum recurso, como por exemplo, postagens.
+
+Você pode conferir essas informações nesses artigos informativos da Meta:
+Restrição de usuários: https://transparency.meta.com/pt-br/enforcement/taking-action/restricting-accounts/
+Contabilização de advertências: https://transparency.meta.com/pt-br/enforcement/taking-action/counting-strikes
+
+
+XXXXX, eu compreendo a sua situação, porém apenas para alinhar com você sobre essa questão, o serviço de detecção de conteúdos que vão contra as Diretrizes da comunidade do IG é automatizado, feito pelo próprio sistema, e este suporte aqui é voltado para as tratativas do Selo Meta Verified, sendo assim, não temos o poder de tirar restrições, apenas a própria plataforma lida com restrições das contas, seguindo as regras de como foi programada para funcionar.
+
+Ainda assim, a plataforma disponibiliza, em alguns casos, a opção do usuário recorrer da remoção, e nesse caso, aparece o botão "solicitar análise", o que que você já fez, certo?
+
+Nesse caso, basta aguardar mesmo, e cuidar para não sofrer novas advertências/avisos e/ou remoção de conteúdo, que gradativamente, sua conta vai voltando ao normal 🙂
+
+
+
+======================
 
 ARRUMAR ESSE TEEEXTTTOOOO
 
