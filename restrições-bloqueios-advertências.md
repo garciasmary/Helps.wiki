@@ -2,6 +2,9 @@ Restrição de usuários: https://transparency.meta.com/pt-br/enforcement/taking
 
 Contabilização de advertências: https://transparency.meta.com/pt-br/enforcement/taking-action/counting-strikes
 
+O que fazer caso acredite que o Instagram não deveria ter removido sua publicação: https://www.facebook.com/help/instagram/280908123309761/?helpref=uf_share
+
+Diretrizes da Comunidade: https://help.instagram.com/477434105621119?helpref=faq_content
 
 
 ARRUMAR ESSE TEEEXTTTOOOO
