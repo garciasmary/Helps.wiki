@@ -242,7 +242,7 @@ Meta Pro Team
 
 Bom dia/XXXX, espero que esteja bem!
 
-Antes de tudo, o ID do seu caso é 965798435040937. 
+Antes de tudo, o ID do seu caso é XXXXXXXXXX. 
 
 Me chamo Maria, sou da Meta Pro Team, serei responsável pelo seu caso e irei te orientar a respeito da sua solicitação. 
 Entendi que você está com uma questão sobre XXXXXXXXXXXXXXXXXXX. Fique tranquilo(a) que eu estarei do seu lado para que possamos esclarecer essa questão da melhor forma possível.
