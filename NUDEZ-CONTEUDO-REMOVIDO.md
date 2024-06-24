@@ -38,3 +38,12 @@ Vale lembrar que as postagens passam por análise constante do nosso algoritmo, 
 Espero que tenha esclarecido suas dúvidas, mas se tiver mais alguma questão, estamos a disposição!
 
 Agradecemos que tenhas contactado o Facebook.
+
+=====
+
+Nas diretrizes da plataforma diz o seguinte: Sabemos que há momentos em que as pessoas podem querer compartilhar imagens de nudez de natureza artística ou criativa, mas, por vários motivos, não permitimos nudez (https://www.facebook.com/communitystandards/adult nudity sexual activity) no Instagram. Isso inclui fotos, vídeos e alguns conteúdos criados digitalmente que mostram relações sexuais, genitais e foco em nádegas totalmente expostas.
+Em nossa plataforma, nudez não significa totalmente sem roupas, mas roupas íntimas também se enquadram, entende?
+
+Aqui está o link das diretrizes para que possa dar uma
+olhada: https://www.facebook.com/help/instagram/477434105621
+Fazendo esta configuração e tomando um cuidado redobrado com esse tipo de conteúdo, sua conta voltará ao normal certinho! Mas os avisos permanecerão em sua conta por algum tempo.
