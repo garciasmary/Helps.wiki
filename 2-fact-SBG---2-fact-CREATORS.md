@@ -1,4 +1,23 @@
-![image](https://github.com/garciasmary/Helps/assets/154003833/97e73e02-c348-4d16-97a5-363a2a356115)
+--------------------- **CREATORS** -------------------------------
+
+📲 CÓDIGO 2FAC SMS NÃO CHEGA NO NÚMERO CADASTRADO/TROCOU DE NÚMERO 📲
+
+- Quando algum cliente entrar em contato avisando que solicitou o código 2fac via SMS e não chega no dispositivo cadastrado/trocou número de celular e não é mais aquele/entrou em contato porque a conta da namorada/amante/irmão/namorado/etc não recebe o código de 2fac quando solicita, passar esse procedimento:
+
+1. Acessar o link [instagram.com/hacked](http://instagram.com/hacked)
+2. Informar que não tem acesso ao dispositivo/número cadastrado para receber o SMS
+3. Solicitar confirmação do e-mail e redefinir a senha
+
+O cliente vai conseguir acessar a conta normalmente após algumas horas.
+[My Instagram was Hacked | Instagram Support](https://l.facebook.com/l.php?u=https%3A%2F%2Finstagram.com%2Fhacked&h=AT2_oN2912ve1ageuaFqL5zShoqERATR2WiImdmigxm8VlunhRd2L1NB8fVn6fOCvrA85cteOwrqwAHBE_Dli6XJCT0ciYQ0r1j8FcfqqBPHHwk7Uo8leQ1k40bmolyimoEewYWdiq7lqIDRmeAYicFBAoduPQ)
+
+pode substituir o [instagram.com/hacked](https://l.facebook.com/l.php?u=http%3A%2F%2Finstagram.com%2Fhacked&h=AT12DM8nLUC3Yw7kId9Lq46U9jbqLou-X69nXosH0zvn9NKUebS7ez2KN5ehObZ5Uel6BaRQy8xonw1u0qJLjeN2gsKS2uwuSGu5oeU8AoVVaGXLRMW-u6_WWaDJdD-jgjnQ4uYiu5eX3sfn1w) pelo [facebook.com/hacked](https://facebook.com/hacked)
+
+
+--------------- **SBG** ---------------
+
+
+ ![image](https://github.com/garciasmary/Helps/assets/154003833/97e73e02-c348-4d16-97a5-363a2a356115)
 
 PESSOAL!! CASO 2FAC QUE O CLIENTE NÃO CONSEGUE ATIVAR NO PERFIL DELE PQ DIZ QUE A CONTA É NOVA PRECISA USAR MAIS ETC
 
