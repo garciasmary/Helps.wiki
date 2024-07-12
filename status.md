@@ -1,7 +1,7 @@
 Status **FACEBOOK**
 https://www.facebook.com/profile_status/
 
-STATUS **INSTAGRAM**
+Status **INSTAGRAM**
 
 Poderia me enviar um print em tela cheia do status da sua conta?
 
