@@ -31,9 +31,11 @@ Para **cancelar seus benefício**s na Central de Contas:
 
 O cancelamento dos benefícios do Meta Verified removerá imediatamente seu selo de verificação e assim, você poderá alterar e aguardar período de assimilação para  assinar conosco novamente
 
-XXXXXX, caso você precise do link da App Store ou Google Play para refazer a assinatura, eu vou deixar um link aqui da Meta, que é para reembolsos mas dentro desse material tem o link para o suporte para Iphone e Android, e lá você refaz sua assinatura, ok?
+XXXXXX, caso você precise do link da App Store ou Google Play, eu vou deixar um link aqui da Meta, e dentro desse material tem o link para o suporte para Iphone e Android: https://www.facebook.com/help/instagram/733588818279964/?helpref=related_articles
 
-https://help.instagram.com/1406988796784569/?cms_platform=iphone-app&helpref=platform_switcher
+--------------
+
+REEMBOLSO https://help.instagram.com/1406988796784569/?cms_platform=iphone-app&helpref=platform_switcher
 
 
 
