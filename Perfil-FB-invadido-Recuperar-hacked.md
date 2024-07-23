@@ -1,3 +1,5 @@
+Se estiver preocupada com a segurança da sua conta, nós podemos ajudá-la.
+https://www.facebook.com/hacked/
 
 Recuperar a conta caso acredite que sua conta do Facebook foi invadida ou se alguém a estiver usando sem a sua permissão
 https://www.facebook.com/help/203305893040179
