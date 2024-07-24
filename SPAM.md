@@ -6,6 +6,9 @@ Eu adoraria remover essa restrição manualmente para você, mas isso excede nos
 
 Para te auxiliar a compreender melhor sobre esse assunto, deixarei dois artigos que contem mais informações sobre o que foi passado.
 
+SPAM https://transparency.meta.com/pt-br/policies/community-standards/spam/?source=https%3A%2F%2Fwww.facebook.com%2Fcommunitystandards%2Fspam#post-report-communication
+
 [Spam | Central de Transparência [url=](https://transparency.fb.com/en-gb/policies/community-standards/spam/)https://transparency.fb.com/en-gb/policies/community-standards/spam/]
 
 [Diretrizes da Comunidade | Central de Ajuda do Instagram [url=](https://help.instagram.com/477434105621119)https://help.instagram.com/477434105621119]
+
