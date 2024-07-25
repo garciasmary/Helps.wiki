@@ -1,7 +1,7 @@
 
 XXXXXXX, obrigada por aguardar, para podemos seguir com a tratativa do atendimento aqui, vou alinhar com você que "shadowban" não é um termo oficial da Meta, não existe essa programação da plataforma, mas é fomentado por gerenciadores de trafego para atrair clientes, ok?
 
-------------
+==============================
 
 XXXXXXXX, enquanto pedi que aguardasse, verifiquei sua conta, e pude constatar que ela está saudável e sem nenhuma restrição, isso é um sinal muito bom! Nesse caso, é apenas uma questão de estudar suas métricas, seu público e conteúdo. XXXXXXX, apenas para alinhar com você, este suporte aqui é voltado para as tratativas do Selo Meta Verified, e engajamento é algo de total responsabilidade do criador de conteúdo. Mas fique tranquilo que vou te passar algumas dicas oficiais da Meta pra te ajudar nessa questão
 
@@ -37,13 +37,15 @@ E este último, você encontrará nossa plataforma de cursos totalmente voltada 
 
 XXXXXXXX, Tenho certeza que colocando essas orientações em prática, seu engajamento só tende a melhorar! 
 
+=================================
 
+Primeiramente, gostaria de alinhar que quando se trata de engajamento, nosso sistema compreende essa questão como algo orgânico, ou seja, algo que depende exclusivamente da interação entre criador de conteúdo e usuário que consome o conteúdo desenvolvido. 
 
+Sendo assim, como a questão é orgânica encontrei algumas dicas para te ajudar no seu desempenho, visto que entendo como é algo importante para você e sei que pode te ajudar em seu trabalho
 
+Sempre recomendamos uma interação mais humana com eles, visto que as pessoas que acompanham um perfil na nossa plataforma, buscam se relacionar tbm com o próprio criador do conteúdo. Recomendo você investigar quais tipos ou quais temas mais engajam (Comentário, Likes, Compartilhamentos e afins)
 
-
-
-
+Eu percebi que nos seus últimos Reels, por exemplo, quando seus seguidores e a comunidade interage nos comentários, gera um retorno melhor de Likes e Views por exemplo
 
 
 ============================
