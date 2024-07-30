@@ -71,3 +71,50 @@ Sobre os Insights do Instagram | Central de Ajuda do Instagram [url=[https://hel
 
 Entenda como os algoritmos do Instagram funcionam e como eles afetam a classificação | Instagram for Creators [url=https://creators.instagram.com/grow/algorithms-and-ranking]
 
+=========================================================================
+
+[COMO EXPLICAR ENGAJAMENTO]
+
+Primeiramente, gostaria de adiantar que este suporte trata de questões técnicas relacionada ao perfil. Sendo assim, quando se trata de engajamento, nosso sistema compreende essa questão como algo orgânico, ou seja, algo que depende exclusivamente da interação entre criador de conteúdo e usuário que consome o conteúdo desenvolvido. 
+
+Além disso, quando existe essa questão em relação aos stories, é preciso entender que trata-se dos seguidores, de acordo com sua vontade (Orgânico), clicarem e visualizarem.
+
+Sendo assim, como a questão é orgânica, não temos um escopo para lidar. Mas, vou buscar algumas dicas para te ajudar no seu desempenho, visto que entendo como é algo importante para você e sei que pode te ajudar em seu trabalho, combinado?
+
+Sobre a questão de seus seguidores aumentarem com o passar do tempo, fico feliz que você esteja conquistando essas marcas em seu empreendimento! Mas, para ampliar os horizontes de conhecimento com a plataforma, gostaria de explicar para você que esses resultados não são Diretamente Proporcionais, ou seja, mesmo que seus números de seguidores aumente, não necessariamente seu engajamento aumenta. 
+
+Sendo assim, sempre recomendamos uma interação mais humana com eles, visto que as pessoas que acompanham um perfil na nossa plataforma, buscam se relacionar tbm com o próprio criador do conteúdo. 
+
+Recomendo você investigar quais tipos ou quais temas mais engajam (Comentário, Likes, Compartilhamentos e afins)
+
+
+===================================================================================
+
+XXXXXXXXXXX, nesse caso de engajamento e métricas, vou resumir o que conversamos:
+
+Basicamente, quando os usuários interagem com o seu conteúdo, faz com que o algoritmo do Instagram leve cada vez mais pra frente seu conteúdo. 
+
+Na hora de criar uma publicação, o ideal é investir em um conteúdo que as pessoas se vejam no que é publicado e consigam interagir, seja dando like, comentando e principalmente compartilhando. Uma excelente ferramenta pra isso é o Reels. 
+
+Os stories são uma ferramenta mais seleta onde o engajamento, comparado com outras ferramentas, é um pouco mais disputado, visto que a competição é maior (um exemplo para facilitar, pega o seu perfil e confere quantos stories os perfis que você segue postam e pode ver que não é possível ver todos, por isso, mesmo você seguindo os perfis que mais gosta, não necessariamente vai engajar em todos os stories que todos os perfis postam).
+
+Crie estratégias de conteúdo que façam as pessoas se identificarem, rirem ou até aprenderem algo novo, costuma dar muito certo, mas isso envolve um conteúdo bem produzido (as pessoas levam em consideração, qualidade de áudio e do video mais a sério do que imaginamos 🙂 ).
+
+Para te ajudar com as dicas, vou acrescentar mais um link que vai te apoiar nessa questão:
+
+[https://creators.instagram.com/?locale=pt_BR] - Conecte o seu mundo com criatividade
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
