@@ -1,0 +1,3 @@
+Entendemos que você precisa de ajuda com essa outra questão. Aqui no nosso suporte temos capacidade de tratar um assunto a cada número de caso criado. Pedimos a sua gentileza de abrir uma nova solicitação após o encerramento desta para termos a oportunidade de te ajudar com isso o mais rápido possível, tudo bem? 
+
+Agradecemos sua compreensão. Estamos encerrando esse caso, sinta-se a vontade para retornar conosco sempre que precisar. Agradecemos o contato com a Meta Pro Team. Tenha uma ótima semana!
