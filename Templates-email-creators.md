@@ -289,3 +289,18 @@ Agradecemos por entrar em contato com o Meta,
 
 Maria
 Meta Pro Team
+===================
+PRAZO
+
+Olá XXxxxx, bom dia! Espero que esteja bem!
+
+Meu nome é Maria, sou da Meta Pro Team e estou auxiliando seu atendimento hoje.
+
+Ainda estamos aguardando a análise do seu caso e acompanhando de perto para informá-lo assim que houverem atualizações. No meio tempo, permanecemos à disposição para sanar quaisquer dúvidas.
+
+Muito obrigada pelo sua compreensão.
+
+Agradecemos por entrar em contato com o Meta Pro Team,
+
+Maria
+Meta Pro Team
