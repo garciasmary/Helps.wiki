@@ -1,0 +1,3 @@
+Fizemos alguns testes e com base em nossa consulta, seu verificado está ativo normalmente e é possível vê-lo através da plataforma do Instagram. Recentemente, recebemos diversos apontamentos semelhantes ao seu e constatamos que se trata de um Bug Visual. Nosso time de engenharia tem se empenhado em corrigir essa questão e solicitaram que em casos semelhantes ao seu, eles recebem os reports diretamente através do link de relatório abaixo.
+
+Relatar um problema técnico no Instagram - https://pt-br.facebook.com/help/instagram/381579045265733/
