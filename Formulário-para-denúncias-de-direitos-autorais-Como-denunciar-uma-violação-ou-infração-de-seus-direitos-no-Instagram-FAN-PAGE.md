@@ -5,14 +5,21 @@ https://www.facebook.com/help/contact/1758255661104383?paipv=0&eav=AfahIEner97gf
 https://help.instagram.com/contact/372592039493026
 
 ======
-[FAN PAGE] 
 
-XXXXXX, a Meta dá muito valor a conteúdos autênticos, e usar imagens de outra pessoa, sempre corre o risco da conta ser desativada, pois pode sofrer denúncias de outros usuários ou até mesmo dos próprios administradores da pagina da pessoa que você está divulgando a imagem. 
-Os perfis oficiais podem fazer a liberação de direitos autorais e nesse caso seus conteúdos têm a permissão para serem divulgados, porém mesmo assim, pode sofrer denúncias. 
+[FAN PAGE]
 
-Tendo isso em mente, você deve primeiramente trocar a configuração do seu perfil para "conta profissional" e também, deixar claro na sua Bio que se trava de uma Fan page. Isso te ajudará a manter sua página, mas sempre lembrando de seguir as Diretrizes da Comunidade do Instagram. 
+A Meta valoriza conteúdos autênticos, e o uso de imagens de terceiros pode resultar na desativação da conta devido a denúncias, tanto de usuários quanto dos administradores das páginas. Perfis oficiais podem liberar direitos autorais, permitindo a divulgação de seus conteúdos, mas imagens não originais ainda podem ser denunciadas.
 
-Vi que você está interessada em cumprir nossas políticas e manter sua conta saudável, então ou deixar aqui pra você os links oficiais da Meta, para que você possa estudar certinho sobre esse assunto: 
+Para criar sua Fan Page, altere as configurações do seu perfil para:
+- Configurações
+- Conta profissional
+- Obtenha ferramentas profissionais
+- Página de fãs
+
+Além disso, deixe claro em sua bio que se trata de uma Fan Page. Isso te ajudará a manter sua página, mas sempre lembrando de seguir as Diretrizes da Comunidade do Instagram. 
+
+
+Como você demonstra interesse em seguir nossas políticas e manter sua conta saudável, aqui estão os links oficiais da Meta para você se aprofundar no assunto: 
 
 Diretrizes da Comunidade
 [url=https://help.instagram.com/477434105621119?helpref=faq_content]
