@@ -37,7 +37,7 @@ XXXXXX, caso você precise do link da App Store ou Google Play, eu vou deixar um
 
 REEMBOLSO https://help.instagram.com/1406988796784569/?cms_platform=iphone-app&helpref=platform_switcher
 
-
+Como atualizar as informações do seu perfil de criador de conteúdo do Meta Verified: https://www.facebook.com/help/258006833220217?ref=shareable
 
 ----
 PARA ALTERAÇÃO DE FOTO: 
