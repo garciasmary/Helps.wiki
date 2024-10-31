@@ -42,3 +42,19 @@ Como atualizar as informações do seu perfil de criador de conteúdo do Meta Ve
 ----
 PARA ALTERAÇÃO DE FOTO: 
 a justificativa é que o selo serve pra comprovar/certificar que a pessoa é ela mesma, por isso a foto tem que bater com os documentos, e a aprovação é feita de forma automatizada, pelo sistema, se a IA não conseguir bater a foto dele com o documento, ela não aprova
+
+==========================================================
+CANCELAMENTO PARA EMPRESA / MUDAR FOTO DE PERFIL
+
+Como atualizar a foto do perfil da sua empresa no Meta Verified
+https://www.facebook.com/business/help/1163092631724169?id=579726174359330
+
+Como cancelar a assinatura do Meta Verified para sua empresa
+https://www.facebook.com/business/help/268488269303385?id=579726174359330
+
+
+
+
+
+
+
