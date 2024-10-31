@@ -44,6 +44,8 @@ PARA ALTERAÇÃO DE FOTO:
 a justificativa é que o selo serve pra comprovar/certificar que a pessoa é ela mesma, por isso a foto tem que bater com os documentos, e a aprovação é feita de forma automatizada, pelo sistema, se a IA não conseguir bater a foto dele com o documento, ela não aprova
 
 ==========================================================
+
+
 CANCELAMENTO PARA EMPRESA / MUDAR FOTO DE PERFIL
 
 Como atualizar a foto do perfil da sua empresa no Meta Verified
