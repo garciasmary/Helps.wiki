@@ -26,3 +26,6 @@ Transmita ao vivo e receba pagamentos. - https://creators.instagram.com/earn-mon
 Receba as novidades do Instagram - https://business.instagram.com/blog/novas-formas-de-monetizacao-para-criadores-de-conteudo?locale=pt_BR
 
 Selos na Instagram Live chegam para mais criadores de conteúdo - https://business.instagram.com/blog/selos-na-instagram-live-para-mais-criadores-de-conteudo?locale=pt_BR#:~:text=No%20in%C3%ADcio%20deste%20ano,%20come%C3%A7amos%20a%20testar
+
+Como atualizar uma conta de recebimento no Facebook: https://www.facebook.com/business/help/908652302887311/
+
