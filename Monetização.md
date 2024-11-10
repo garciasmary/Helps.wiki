@@ -1,3 +1,6 @@
+Como verificar o status de monetização da sua conta do Instagram e do seu conteúdo - https://www.facebook.com/help/instagram/561796329332844?cms_platform=iphone-app&helpref=platform_switcher
+
+
 Sobre as regras para monetização - 
 https://www.facebook.com/business/help/185404538833362?id=2520940424820218
 [Voltar ao catálogo](https://www.facebook.com/business/learn/directory)
