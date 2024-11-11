@@ -41,11 +41,17 @@ Como enviar um recurso se o seu conteúdo, Página ou perfil de criador de conte
 
 -Criar conteúdo público em Páginas, perfis profissionais, grupos ou eventos no Facebook (não vale para perfis pessoais normais).
 Viver em um país qualificado onde o Facebook permita monetização.
+
 -Seguir as regras do Facebook, como os Padrões da Comunidade (sem discurso de ódio, violência, fake news, etc.) e as Políticas de Monetização de Conteúdo (conteúdo original, sem sensacionalismo ou engajamento falso).
+
 -Criar conteúdo original, ou seja, algo que você tenha criado ou esteja diretamente envolvido.
+
 -Evitar manipulação de engajamento, como comprar seguidores ou usar bots para aumentar visualizações.
+
 -Ter uma presença estabelecida, ou seja, ter pelo menos 30 dias de atividade e uma base de seguidores razoável.
+
 -Seguir regras de pagamentos e de uso das ferramentas, dependendo de onde você publica (Páginas, grupos, eventos).
+
 -Além disso, políticos e governos não podem monetizar, e você pode perder a capacidade de monetizar se violar essas regras.
 
 Essas regras ajudam a garantir que o conteúdo monetizado seja autêntico, seguro e interessante para os usuários.
