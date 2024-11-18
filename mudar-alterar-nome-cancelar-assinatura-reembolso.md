@@ -11,7 +11,7 @@ Vou te deixar também o passo a passo de como você deve fazer!
 Para **cancelar sua assinatura** na loja de App: 
 
 
-1. Abra o app de lojas do seu aparelho, App Store/Android 
+1. Abra o app de lojas do seu aparelho, App Store/Google Play 
 2. Clique em sua foto/usuário no canto superior direto da tela. 
 3. Toque em "Assinaturas" 
 4. Clique em Meta Verified. 
