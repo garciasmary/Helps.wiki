@@ -31,6 +31,10 @@ Para **cancelar seus benefício**s na Central de Contas:
 
 O cancelamento dos benefícios do Meta Verified removerá imediatamente seu selo de verificação e assim, você poderá alterar e aguardar período de assimilação para  assinar conosco novamente
 
+Como cancelar sua assinatura de criador de conteúdo do Meta Verified
+ - https://help.instagram.com/2493708854110841/?helpref=uf_share 
+
+
 XXXXXX, caso você precise do link da App Store ou Google Play, eu vou deixar um link aqui da Meta, e dentro desse material tem o link para o suporte para Iphone e Android: https://www.facebook.com/help/instagram/733588818279964/?helpref=related_articles
 
 --------------
