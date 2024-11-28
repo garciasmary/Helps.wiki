@@ -1,4 +1,6 @@
-# **Formulário para denúncias de direitos autorais - FACEBOOK**
+**Sobre o conteúdo de marca no Instagram** https://pt-br.facebook.com/business/help/help.instagram.com/help.instagram.com/128845584325492/
+
+**Formulário para denúncias de direitos autorais - FACEBOOK**
 https://www.facebook.com/help/contact/1758255661104383?paipv=0&eav=AfahIEner97gfKDchsuidd8XZpAdjgFnQzippCPDBNoacQ6sqch9gJrLTi0jKdzsNNU
 
 **Como denunciar uma violação ou infração de seus direitos no Instagram - INSTAGRAM**
