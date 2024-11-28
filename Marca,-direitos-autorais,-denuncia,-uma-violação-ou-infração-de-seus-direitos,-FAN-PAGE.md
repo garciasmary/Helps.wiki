@@ -1,5 +1,16 @@
 **Sobre o conteúdo de marca no Instagram** https://pt-br.facebook.com/business/help/help.instagram.com/help.instagram.com/128845584325492/
 
+(EXPLICANDO) 
+Imagina que você é uma pessoa que faz vídeos ou tira fotos e coloca no Instagram, mostrando coisas legais como roupas, brinquedos ou até lugares para viajar. Quando você recebe alguma coisa de uma marca, como um presente, um produto, ou até mesmo dinheiro, para falar sobre isso nas suas postagens, isso é o que chamamos de "conteúdo de marca".
+
+Por exemplo, se você ganha uma camiseta de uma marca famosa e tira uma foto usando ela, isso é conteúdo de marca. O importante é que, quando você faz isso, precisa avisar para todo mundo que está fazendo uma parceria com a marca. Isso é para ser bem claro, mostrando que você está falando sobre o produto porque a marca te deu algo em troca. Isso ajuda as pessoas a saberem que você não está falando só porque gosta, mas porque foi um acordo entre vocês.
+
+No Instagram, sempre que você fizer isso, a marca precisa aparecer e deve ter a palavra "Parceria paga" na sua publicação. Assim, todo mundo sabe que é uma parceria e que você recebeu algo para divulgar o produto ou serviço. Mesmo que você use uma conta pessoal, precisa marcar a marca.
+
+Tem algumas regras que você precisa seguir para isso funcionar direitinho. Se você falar de produtos que são proibidos (como bebidas alcoólicas ou produtos perigosos) ou se for algo para maiores de idade, o Instagram vai remover essas postagens se não seguir as regras certinhas.
+
+Resumindo: conteúdo de marca é quando você mostra algo que recebeu de uma marca e precisa avisar para as pessoas que foi uma troca, colocando "Parceria paga" nas suas postagens!
+
 **Formulário para denúncias de direitos autorais - FACEBOOK**
 https://www.facebook.com/help/contact/1758255661104383?paipv=0&eav=AfahIEner97gfKDchsuidd8XZpAdjgFnQzippCPDBNoacQ6sqch9gJrLTi0jKdzsNNU
 
