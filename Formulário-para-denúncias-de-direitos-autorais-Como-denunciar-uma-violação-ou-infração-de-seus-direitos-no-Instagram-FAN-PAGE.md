@@ -7,6 +7,8 @@ https://help.instagram.com/contact/372592039493026
 Se você enviou uma denúncia de propriedade intelectual e depois chegou a um acordo com a pessoa que publicou o conteúdo ou se denunciou o conteúdo por engano, pode retirar sua denúncia de propriedade intelectual.
 **Retirar uma denúncia de propriedade intelectual enviada ao Instagram**: https://www.facebook.com/help/instagram/275268756304020/
 
+**Violação de Propriedade Intelectual de Terceiros** https://transparency.meta.com/pt-br/policies/community-standards/intellectual-property/
+
 
 ======
 
