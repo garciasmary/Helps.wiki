@@ -1,12 +1,16 @@
-**Formulário para denúncias de direitos autorais - FACEBOOK**
+# **Formulário para denúncias de direitos autorais - FACEBOOK**
 https://www.facebook.com/help/contact/1758255661104383?paipv=0&eav=AfahIEner97gfKDchsuidd8XZpAdjgFnQzippCPDBNoacQ6sqch9gJrLTi0jKdzsNNU
 
 **Como denunciar uma violação ou infração de seus direitos no Instagram - INSTAGRAM**
 https://help.instagram.com/contact/372592039493026
 
+Se você enviou uma denúncia de propriedade intelectual e depois chegou a um acordo com a pessoa que publicou o conteúdo ou se denunciou o conteúdo por engano, pode retirar sua denúncia de propriedade intelectual.
+**Retirar uma denúncia de propriedade intelectual enviada ao Instagram**: https://www.facebook.com/help/instagram/275268756304020/
+
+
 ======
 
-[FAN PAGE]
+## [FAN PAGE]
 
 A Meta valoriza conteúdos autênticos, e o uso de imagens de terceiros pode resultar na desativação da conta devido a denúncias, tanto de usuários quanto dos administradores das páginas. Perfis oficiais podem liberar direitos autorais, permitindo a divulgação de seus conteúdos, mas imagens não originais ainda podem ser denunciadas.
 
