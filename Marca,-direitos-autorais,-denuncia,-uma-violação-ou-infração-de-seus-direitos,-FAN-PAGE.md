@@ -48,3 +48,5 @@ Sobre o Rights Manager
 
 Sobre o modo profissional para perfis no Facebook
 [url=https://www.facebook.com/business/help/2680340558863560/]
+
+O que acontecerá se eu publicar repetidamente no Instagram conteúdo que viole os direitos de propriedade intelectual de terceiros? https://help.instagram.com/1586774981367195
