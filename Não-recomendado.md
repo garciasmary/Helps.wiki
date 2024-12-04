@@ -8,3 +8,10 @@ Atualmente, seu perfil não apresenta restrições, o que é ótimo, significa q
 Vou compartilhar com você um artigo oficial da Meta que explica como essa ferramenta funciona em detalhes:
 
 [Recomendações no Instagram: o que os criadores de conteúdo precisam saber | Instagram for Creators [url=](https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators?locale=pt_BR)https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators?locale=pt_BR]
+
+=================
+
+O que são recomendações no Facebook? https://www.facebook.com/help/1257205004624246/
+Como ativar ou desativar as recomendações na sua Página comercial https://www.facebook.com/help/548274415377576/
+
+
