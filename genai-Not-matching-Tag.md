@@ -26,6 +26,16 @@ https://review.internalfb.com/intern/review/queue/view/?jobs=1681152172785061
 notable vs me subscribe
 
 
+24/02
+
+https://review.internalfb.com/intern/review/queue/view/?jobs=1849521745795662
+fb failed vs  me manual pay
+
+
+https://review.internalfb.com/intern/review/queue/view/?jobs=1326243515148075
+ fb Ad publishing error vs me Understand monetization eligibility
+
+
 
 
 
