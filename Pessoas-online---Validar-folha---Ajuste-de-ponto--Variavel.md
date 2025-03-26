@@ -15,3 +15,12 @@ Ajuste de ponto
 3. Selecionar o período desejado (data) 
 4. Consultar > Clique para abrir a tela de solicitação de ponto
 5. Para ajustar o ponto, clicar no reloginho no no final da fila
+
+
+-----------------
+Ver folha de VARIÁVEL
+
+- Autoatendimento
+- Minhas consultas
+-  Demonstrativo de pagamento
+- Selecione uma folha de pagamento > Variável
