@@ -1,10 +1,17 @@
-Se envolve dinheiro = payment
-Contéudo que gera dinheiro (ad/bm) = mps
-Acessar conta normal = access user
-Acessar conta que gera dinheiro (ad/bm) = access business
-Conteúdo ou anúncio rejeitado por questões orgânicas = policy
-Todo o resto = eam
-Dúvida/exceções = checklist (conferir sempre)
+Se envolve dinheiro =  PAYMENT
+
+Conteúdo que gera dinheiro (ad/bm) = MPS
+
+Acessar conta normal =  ACCESS USER
+
+Acessar conta que gera dinheiro (ad/bm) = ACCESS BUSINESS
+
+Conteúdo ou anúncio rejeitado por questões orgânicas = POLICY ENFORMENT
+
+Todo o resto = EAM
+
+Dúvida/exceções = CHECKLIST (conferir sempre)
+
 
 ![image](https://github.com/user-attachments/assets/39cc5993-138a-4336-9930-8f53fe7aede0)
 
