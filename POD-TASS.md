@@ -174,3 +174,15 @@ Create business account: MPS
 update business information é EAM
 
 Delete business account: MPS
+
+2Fact - User access
+
+Understand ad spend charges - Payment
+
+Something Else - EAM
+
+Failed payment - Payment  
+
+Disabled or restricted asset - EAM
+
+Ad not rendering correctly - MPS
