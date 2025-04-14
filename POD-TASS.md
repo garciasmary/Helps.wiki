@@ -23,6 +23,60 @@ Dúvida/exceções = CHECKLIST (conferir sempre)
 
 ![image](https://github.com/user-attachments/assets/3045cf42-03de-4d5d-a81b-69061a478a91)
 
+--------
+
+CONTEÚDO TRNSCRITO DOS PRINTS:
+
+EAM Pod Responsibilities
+
+The EAM pod serves as a catch-all for generalist issues and handles specific categories of problems that don't fit neatly into other specialist pods. It's important to recognize when an issue should be routed to EAM rather than a specialist pod.
+
+Restrictions & Enforcement
+Disabled or restricted assets, content taken down, pages not recommendable, and appeals for restrictions.
+
+Account Management
+Profile/page name changes, identity confirmation, admin disputes, and Meta Verified issues.
+
+Monetization
+Setting up monetization, understanding eligibility, managing subscriptions, and fundraising tools.
+
+Safety & Security
+Reporting harassment, impersonation, intellectual property infringements, spam, and suspicious messages.
+
+------
+Payment Pod Issues
+
+The Payments pod is specifically focused on financial transactions, payment methods, and billing issues. Understanding which issues belong to Payments versus other pods is crucial for accurate routing.
+
+Payment Methods
+Adding, removing, or switching payment methods.
+
+Billing Issues
+Failed payments, refunds, and balance discrepancies.
+
+Ad Credits
+Claiming, receiving, or redeeming ad credits.
+
+The Payments pod handles all financial aspects of advertising accounts, including account spending limits, prepaid balances, manual payments, and refund requests. Issues related to declined payment methods, incorrect charges, or TDS refunds also fall under this pod's responsibility.
+
+
+--------
+
+Monetization Product Support (MPS) Issues
+
+MPS handles a wide range of issues related to ad creation, management, and performance. However, there are many exceptions where issues that seem like MPS problems should actually be routed to EAM or other pods.
+
+Ad Performance
+Issues with ad rendering, publishing errors, learning phase, delivery problems, and metrics.
+
+Ad Creation & Editing
+Creating or modifying ads, ad sets, campaigns, images, videos, CTAs, and text.
+
+Technical Setup
+Pixel implementation, app events, SDK setup, and conversion tracking.
+
+Commerce Issues
+Catalog management, shop setup, product listings, and order processing.
 
 
 PRELIMINARY CHECKLIST
@@ -108,9 +162,15 @@ Any issue with FB Live Video OR FB Reels boosting/promoting EAM
 Subscribe to Meta Verified: EAM
 
 Page Taken Down: EAM
+
 Page Admin Dispute: EAM
+
 Cannot Access Marketplace: EAM
+
 Delivery Error: MPS
+
 Create business account: MPS
+
 update business information é EAM
+
 Delete business account: MPS
