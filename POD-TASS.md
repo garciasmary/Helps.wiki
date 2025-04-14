@@ -111,3 +111,6 @@ Page Taken Down: EAM
 Page Admin Dispute: EAM
 Cannot Access Marketplace: EAM
 Delivery Error: MPS
+Create business account: MPS
+update business information é EAM
+Delete business account: MPS
