@@ -95,3 +95,19 @@ The customer reaches out about rejected catalog items (products)	EAM
 The customer wants advice on whether their ad is likely to be approved, but no ad has actually been submitted	EAM
 
 If none of the above apply, and the ad(s) were rejected, the correct pod is Policy Enforcement.
+
+
+Loading issues: MPS
+
+Boost content: MPS
+
+Boost listing EAM
+Boosted posts rejected EAM
+Any issue with FB Live Video OR FB Reels boosting/promoting EAM
+
+Subscribe to Meta Verified: EAM
+
+Page Taken Down: EAM
+Page Admin Dispute: EAM
+Cannot Access Marketplace: EAM
+Delivery Error: MPS
