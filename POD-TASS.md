@@ -188,3 +188,6 @@ Disabled or restricted asset - EAM
 Ad not rendering correctly - MPS
 
 Access or download document - Payment
+
+Close, deactivate or reactivate ad account EAM
+
