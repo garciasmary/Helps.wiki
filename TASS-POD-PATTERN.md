@@ -17,7 +17,7 @@
 * Manage pixel roles or permissions MPS
 * Manage catalog roles or permissions MPS 
 * Manage business account roles or permissions MPS
-Out of scope:
+**Out of scope:**
 Admin dispute for no access in the Business Manager
 account due to no admin available in the Business
 Manager or only a business person - EAM Pod
@@ -36,7 +36,7 @@ Access User pod
 *  Claim refund of unused funds - Payment
 *  Request TDS refund Payment
 
-Claim refund for campaign spending or performance issues (NÃO TEM NO DRIVE DE TASS)
+* Claim refund for campaign spending or performance issues (NÃO TEM NO DRIVE DE TASS)
 
 
 **PIXEL**
