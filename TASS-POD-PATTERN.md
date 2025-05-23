@@ -85,20 +85,21 @@ Hacked asset **SEM BM** => IG, FB e BM: User access. Page e Ad Account: EAM
 
 * Create, edit or duplicate ad, ad set or campaign, MPS 
 **Out of scope:**
-1. Donate Now CTA button for nonprofits and fundraisers
-1. Ads stuck in review
-1. Any issues with creation of Ad in Meta Business Suite
-1. Creation of ads through API
+Donate Now CTA button for nonprofits and fundraisers
+Ads stuck in review
+Any issues with creation of Ad in Meta Business Suite
+Creation of ads through API
 
 * Add or modify CTA, website URL, or display link, MPS 
 **Out of scope:**
-1. Book Now CTA
-1. Buy Tickets
-1. Donate Now
-1. Issues with Profile action buttons
+Book Now CTA
+Buy Tickets
+Donate Now
+Issues with Profile action buttons
 
 * Create, edit or publish content, MPS 
-**Out of scope:** Content created on Instagram
+**Out of scope:** 
+Content created on Instagram
 
 * Create, edit, or duplicate instant form, MPS
 * Add or modify ad images or videos, MPS
